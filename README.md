@@ -1,4 +1,4 @@
-# CrystalSDL3GL
+# Diamond Framework
 
 A small Crystal game-framework starter built on SDL3 and OpenGL 3.3 Core.
 
